@@ -130,6 +130,8 @@ const POPRAWKI_BLOCK =
   '.zl-page .wpcf7 input[type="submit"],.zl-page .wpcf7 .wpcf7-submit{white-space:normal !important;height:auto !important;overflow-wrap:break-word}' +
   ".zl-page .zl-nav .zl-btn{white-space:normal !important;max-width:62vw;text-align:center}" +
   "@media(max-width:340px){.zl-page .zl-reviews__grid{grid-template-columns:1fr !important}}" +
+  // Starsze LP bez .zl-page (PP, IW, Nails Skhool): długi tekst przycisku wysyłki na ostatnim kroku rozpychał ramkę formularza.
+  '.wpcf7 form{max-width:100%;min-width:0}.wpcf7 input[type="submit"],.wpcf7 .wpcf7-submit{white-space:normal !important;height:auto !important;max-width:100%;overflow-wrap:break-word}' +
   "</style>\n" +
   "<!-- /wp:html -->\n\n";
 
