@@ -119,6 +119,17 @@ const POPRAWKI_BLOCK =
   ".zl-nav__in{gap:10px}" +
   ".zl-nav .zl-btn{white-space:nowrap;padding:9px 12px !important;font-size:12.5px !important;line-height:1.2 !important}" +
   "}" +
+  // Telefony (Szymon 26.11.2026, nagrania Clarity): treść wychodziła poza ekran (ucięta z prawej) na ekranach ok. 320 px
+  // i przy powiększonej czcionce systemowej (Android, przeglądarka Facebooka/Instagrama). Kolumna siatki 1fr nie kurczy
+  // się poniżej najszerszego elementu w środku (np. etykiety hero z nowrap), więc dzieci siatek dostają min-width:0,
+  // a długie elementy mogą się zawijać. Przycisk w menu zostaje w jednej linii, dopóki mieści się w 62% szerokości ekranu.
+  ".zl-page .zl-hero__grid > *,.zl-page .zl-hero__txt > *,.zl-page .zl-two > *,.zl-page .zl-final__grid > *,.zl-page .zl-about > *,.zl-page .zl-why__grid > *{min-width:0;max-width:100%}" +
+  ".zl-page .zl-hero__badge{white-space:normal !important}" +
+  ".zl-page .zl-card,.zl-page .zl-form-box,.zl-page .zl-form-slot{max-width:100%;overflow-wrap:break-word}" +
+  ".zl-page .wpcf7 form,.zl-page .wpcf7 form p,.zl-page .wpcf7 label,.zl-page .wpcf7 .wpcf7-form-control-wrap{max-width:100%;min-width:0}" +
+  '.zl-page .wpcf7 input[type="submit"],.zl-page .wpcf7 .wpcf7-submit{white-space:normal !important;height:auto !important;overflow-wrap:break-word}' +
+  ".zl-page .zl-nav .zl-btn{white-space:normal !important;max-width:62vw;text-align:center}" +
+  "@media(max-width:340px){.zl-page .zl-reviews__grid{grid-template-columns:1fr !important}}" +
   "</style>\n" +
   "<!-- /wp:html -->\n\n";
 
